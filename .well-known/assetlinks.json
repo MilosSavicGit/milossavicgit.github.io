@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.bymilossavic.pomalo",
+    "sha256_cert_fingerprints": [
+      "E8:F1:27:89:90:F8:3E:94:CB:18:07:13:26:13:1A:78:D2:5A:9F:B2:C7:D9:7B:EB:56:BB:4A:AE:54:25:1D:D8"
+    ]
+  }
+}]
