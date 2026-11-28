@@ -1,11 +1,16 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.bymilossavic.pomalo",
-    "sha256_cert_fingerprints": [
-      "58:71:96:28:EC:82:24:EF:74:C6:82:87:DF:58:C5:BF:1A:4B:1D:72:09:E8:84:20:D4:E1:42:BD:3D:54:87:B5",
-      "E8:F1:27:89:90:F8:3E:94:CB:18:07:13:26:13:1A:78:D2:5A:9F:B2:C7:D9:7B:EB:56:BB:4A:AE:54:25:1D:D8"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bymilossavic.pomalo",
+      "sha256_cert_fingerprints": [
+        "58:71:96:28:EC:82:24:EF:74:C6:82:87:DF:58:C5:BF:1A:4B:1D:72:09:E8:84:20:D4:E1:42:BD:3D:54:87:B5",
+        "A8:72:BA:DA:01:83:F6:DF:06:DC:7B:3D:78:AB:9F:0D:25:E2:17:01:A3:22:1F:58:69:25:27:19:19:DB:BD:E9",
+        "E8:F1:27:89:90:F8:3E:94:CB:18:07:13:26:13:1A:78:D2:5A:9F:B2:C7:D9:7B:EB:56:BB:4A:AE:54:25:1D:D8"
+      ]
+    }
   }
-}]
+]
